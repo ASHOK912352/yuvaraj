@@ -1,0 +1,4 @@
+.vscode/
+*.log
+target/
+demo/target/

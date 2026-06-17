@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="aurora"></div>
+    <div class="stars-layer" id="starsLayer"></div>
+
+    <!-- Page 1: Login -->
+    <section class="page login-page active" id="loginPage" aria-label="Login page">
+      <div class="anime-skyline" aria-hidden="true">
+        <span class="moon"></span>
+        <span class="tower tower-one"></span>
+        <span class="tower tower-two"></span>
+        <span class="tower tower-three"></span>
+      </div>
+
+      <div class="walking-character" aria-hidden="true">
+        <div class="character-head">
+          <span class="hair hair-left"></span>
+          <span class="hair hair-right"></span>
+          <span class="eye eye-left"></span>
+          <span class="eye eye-right"></span>
+          <span class="smile"></span>
+        </div>
+        <div class="character-body">
+          <span class="arm arm-left"></span>
+          <span class="arm arm-right"></span>
+          <span class="leg leg-left"></span>
+          <span class="leg leg-right"></span>
+        </div>
+      </div>
+
+      <form class="glass-card login-card" id="loginForm">
+        <p class="eyebrow">Birthday surprise</p>
+        <h1>Enter the magic gate</h1>
+        <p class="subtext">A glowing anime birthday memory is waiting inside.</p>
+
+        <label for="nameInput">Name</label>
+        <input id="nameInput" name="name" type="text" autocomplete="name" placeholder="Enter name">
+
+        <label for="dobInput">Date of Birth</label>
+        <input id="dobInput" name="dob" type="date">
+
+        <p class="error-message" id="errorMessage" role="alert"></p>
+        <button class="primary-button" type="submit">Continue</button>
+      </form>
+    </section>
+
+    <!-- Page 2: Wish and glowing heart -->
+    <section class="page wish-page" id="wishPage" aria-label="Birthday wish page">
+      <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+      <div class="balloon-field" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="wish-content">
+        <p class="eyebrow">Today is special</p>
+        <h2 id="birthdayTitle">Happy Birthday</h2>
+        <div class="heart-stage">
+          <canvas id="heartCanvas" width="620" height="560" aria-label="Glowing particle heart"></canvas>
+          <div class="heart-copy">
+            <strong id="heartName">Name</strong>
+            <span id="heartDob">Date of Birth</span>
+          </div>
+        </div>
+        <button class="primary-button" id="toGalleryButton" type="button">Continue</button>
+      </div>
+    </section>
+
+    <!-- Page 3: Memory gallery -->
+    <section class="page gallery-page" id="galleryPage" aria-label="Memory gallery page">
+      <div class="glow-lines" aria-hidden="true"></div>
+      <div class="floating-symbols" id="floatingSymbols" aria-hidden="true"></div>
+
+      <header class="gallery-header">
+        <p class="eyebrow">Memory gallery</p>
+        <h2 id="galleryTitle">Happy Birthday</h2>
+        <button class="music-button" id="musicButton" type="button" aria-pressed="false">Play Music</button>
+      </header>
+
+      <main class="gallery-frame">
+        <img id="memoryImage" src="assets/memory-1.jpeg" alt="Birthday memory photo">
+        <div class="slide-caption" id="slideCaption">Memory 1</div>
+      </main>
+
+      <div class="marquee" aria-hidden="true">
+        <span>🎉 Many More Happy Returns Of The Day 🎉</span>
+        <span>🎉 Many More Happy Returns Of The Day 🎉</span>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
